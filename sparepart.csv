@@ -1,0 +1,5 @@
+id_sparepart,nama_sparepart,kategori,stok,lokasi
+SP001,Bearing 6205,Mekanik,20,Rak A1
+SP002,V-Belt A45,Mekanik,15,Rak A2
+SP003,Relay Omron 24V,Elektrik,10,Rak B1
+SP004,Sensor Proximity,Elektrik,8,Rak B2
